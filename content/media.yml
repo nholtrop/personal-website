@@ -8,6 +8,14 @@
 # For photos, put the image in static/img/ and set image: img/file.jpg
 
 items:
+  - type: press
+    title: Boodschappen in Nederland duurder dan in Duitsland, maar goedkoper dan in België
+    motif: bars
+    outlet: NRC
+    date: Dec 2026
+    url: https://www.nrc.nl/nieuws/2026/12/16/boodschappen-in-nederland-duurder-dan-in-duitsland-maar-goedkoper-dan-in-belgie-a4943843
+    description: On grocery price differences between the Netherlands and its neighbours, with a mention of our research on prices for identical products across countries.
+
   - type: blog
     title: "Black Friday: a real bargain, or the autumn sale in a new coat?"
     motif: pricehistory
